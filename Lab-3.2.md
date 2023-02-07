@@ -1,0 +1,3 @@
+In this lab, we utilized the ping command to learn about ARPs and routing. We started off this lab by pinging google and recording the interaction in Wireshark. Here, we viewed the ICMP. The ICMP stated googles mac address was something we have seen in previous labs. Hence, you can only view the MAC address of systems in your LAN. 
+
+Parts 2 and 3 of this lab involved pinging a neighbor's computer. I was able to ping their computer but due to an issue with the firewall they could not ping mine. I was able to view my neighbor's MAC address by filtering for ARP in Wireshark. When pinging it again and checking the ICMP, an unfamiliar MAC address appeared as my neighbors. 
